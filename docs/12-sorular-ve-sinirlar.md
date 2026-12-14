@@ -39,12 +39,12 @@ gerçek sisteme karşı çalışır.
 **Bu projede senin payın ne?**
 Hackathon gecesi iki kişiydik; kaptan bendim. Gecede Ayşe mimari dokümanları, Identity/Transaction servislerinin ilk
 hâlini ve frontend temelini kurdu. Ben entegrasyonu, AI kapalıyken çalışan akışı, demo akışlarını ve arayüzü yaptım.
-Etkinlikten sonraki Part 0–6 tamamlamasını tek başıma yaptım. Kodun önemli bir kısmını yapay zekâyla (Claude Code)
+Etkinlikten sonraki tamamlamayı tek başıma yaptım. Kodun önemli bir kısmını yapay zekâyla (Claude Code)
 birlikte, kendi koyduğum kurallar altında yazdım. Her değişikliği okudum, testle doğruladım ve küçük PR'larla birleştirdim.
 
 **Yapay zekâyla yazılan kodu nasıl sahiplendin?**
 Kuralları ben koydum: tek komutla açılış, her iş kuralı için önce kırmızı test, yeşil CI olmadan merge yok. Her PR'ın
-açıklamasını ben yazdım ve bu dokümanlardaki her sayıyı koddan doğruladım.
+açıklamasını ben yazdım.
 
 ## Bilinen sınırlar
 

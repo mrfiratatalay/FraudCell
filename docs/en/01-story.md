@@ -11,8 +11,7 @@ payments. It had to:
 - Ask the customer "was this you?" when needed.
 - Keep analysts motivated with points, badges and a leaderboard.
 
-There were four roles: customer, analyst, supervisor and administrator. The case document is in the repository:
-[CodeNight_FINAL_FraudCell_Case.pdf](../../BACKEND/references/CodeNight_FINAL_FraudCell_Case.pdf).
+There were four roles: customer, analyst, supervisor and administrator.
 
 ## Team and roles
 
@@ -30,9 +29,8 @@ competed as All-Star finalists.
 
 By the end of the night the system worked, but it didn't start on a clean machine and many rules were missing.
 
-**After the event (November 2026, Parts 0–6).** I finished the project end to end so I could defend it on my CV. I wrote
-a large part of the code together with AI (Claude Code), under rules I set myself. Every step went in as a separate PR,
-and every PR was merged with green CI.
+**After the event (November 2026).** I finished the project end to end on my own. Every step went in as a separate PR,
+and every PR was merged with green CI. How I used an AI coding assistant is covered in the [FAQ](12-faq-and-limits.md).
 
 ## My rules
 
@@ -56,6 +54,6 @@ and every PR was merged with green CI.
 | Tests | 5 C# tests | 51 .NET, 49 Python, 11 unit, 2 browser tests + 47 demo and 96 security checks |
 | CI | Red since July | 5 green jobs: .NET, AI, frontend, compose, end-to-end demo |
 | UI | Card stacks, marketing copy | Case tables, a decision panel, light and dark themes |
-| Docs | 36k lines of AI-generated plans | These 12 files, in Turkish and English |
+| Docs | Design notes written during the hackathon | These 12 files, in Turkish and English |
 
-Sources for the numbers: the latest CI run and [CASE-CHECKLIST.md](../CASE-CHECKLIST.md).
+Source for the numbers: the latest CI run.

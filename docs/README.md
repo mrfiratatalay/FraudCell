@@ -35,7 +35,6 @@ English version: [en/README.md](en/README.md)
 
 Ayrıca:
 
-- [CASE-CHECKLIST.md](CASE-CHECKLIST.md): vaka dokümanının maddeleriyle karşılaştırma.
 - [EVENTS.md](../BACKEND/EVENTS.md): olay kataloğu.
 - [MODEL_CARD.md](../BACKEND/src/Ai/fraudcell-ai/MODEL_CARD.md): model kartı.
 

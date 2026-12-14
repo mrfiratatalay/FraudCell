@@ -35,7 +35,6 @@ Türkçe sürüm: [../README.md](../README.md)
 
 Also:
 
-- [CASE-CHECKLIST.md](../CASE-CHECKLIST.md): the case requirements, item by item (in Turkish).
 - [EVENTS.md](../../BACKEND/EVENTS.md): the event catalogue.
 - [MODEL_CARD.md](../../BACKEND/src/Ai/fraudcell-ai/MODEL_CARD.md): the model card.
 

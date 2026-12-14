@@ -11,8 +11,7 @@ yakalayan bir platform. İstenenler:
 - Gerekirse müşteriye "bu işlemi sen mi yaptın?" diye sormak.
 - Analistleri puan, rozet ve liderlik tablosuyla motive etmek.
 
-Dört rol vardı: müşteri, analist, süpervizör, yönetici. Vaka dokümanı repoda duruyor:
-[CodeNight_FINAL_FraudCell_Case.pdf](../BACKEND/references/CodeNight_FINAL_FraudCell_Case.pdf).
+Dört rol vardı: müşteri, analist, süpervizör, yönetici.
 
 ## Ekip ve roller
 
@@ -29,9 +28,8 @@ olarak yarıştık.
 
 Gece biterken sistem çalışıyordu ama temiz bir makinede açılmıyordu ve birçok kural eksikti.
 
-**Etkinlik sonrası (Kasım 2026, Part 0–6).** Projeyi CV'mde savunabilmek için baştan sona ben tamamladım. Kodun önemli
-bir kısmını yapay zekâyla (Claude Code) birlikte, kendi koyduğum kurallar altında yazdım. Her adımı ayrı bir PR'da
-yaptım ve her PR'ı yeşil CI ile birleştirdim.
+**Etkinlik sonrası (Kasım 2026).** Projeyi uçtan uca tek başıma tamamladım. Her adımı ayrı bir PR'da yaptım ve her
+PR'ı yeşil CI ile birleştirdim. Yapay zekâ asistanı kullanımını [SSS](12-sorular-ve-sinirlar.md)'de anlattım.
 
 ## Kendime koyduğum kurallar
 
@@ -54,6 +52,6 @@ yaptım ve her PR'ı yeşil CI ile birleştirdim.
 | Testler | C# tarafında 5 test | 51 .NET, 49 Python, 11 birim, 2 tarayıcı testi + 47 demo, 96 güvenlik kontrolü |
 | CI | Temmuz'dan beri kırmızıydı | 5 iş yeşil: .NET, AI, frontend, compose, uçtan uca demo |
 | Arayüz | Kart yığınları, pazarlama metinleri | Vaka tabloları, karar paneli, açık/koyu tema |
-| Dokümanlar | 36 bin satır AI üretimi plan | Bu 12 dosya, Türkçe ve İngilizce |
+| Dokümanlar | Hackathon sırasında yazılan tasarım notları | Bu 12 dosya, Türkçe ve İngilizce |
 
-Sayıların kaynağı: son CI koşusunun çıktısı ve [CASE-CHECKLIST.md](CASE-CHECKLIST.md).
+Sayıların kaynağı: son CI koşusunun çıktısı.

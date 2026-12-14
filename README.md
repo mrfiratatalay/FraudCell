@@ -25,7 +25,7 @@
   <img alt="CI" src="https://github.com/mrfiratatalay/FraudCell/actions/workflows/ci.yml/badge.svg">
 </p>
 
-## Benim ağzımdan
+## Proje hakkında
 
 FraudCell'i Turkcell CodeNight 2026 All-Star finalinde, kaptanı olduğum iki kişilik takımla (Ayşe Mandıralı ve ben)
 bir gecede yazdık. Vaka şuydu: her ödemeyi yapay zekâyla skorla, riskli olanı vakaya çevirip uzmanlığına uygun analiste
@@ -33,11 +33,10 @@ ata, SLA ile takip et, gerekirse müşteriye "bu işlemi sen mi yaptın?" diye s
 sistem çalışıyordu ama temiz bir makinede açılmıyordu.
 
 Etkinlikten sonra projeyi tek başıma tamamladım. Her servise kendi veritabanını verdim. Olayları outbox ve inbox ile
-kaybolmaz hâle getirdim. Jürinin deneyeceği 96 saldırıyı bir betiğe yazıp CI'a bağladım. Arayüzü bir vaka yönetim aracı
-gibi yeniden kurdum. Kodun önemli bir kısmını yapay zekâyla (Claude Code), kendi koyduğum kurallar altında yazdım:
-önce kırmızı test, yeşil CI olmadan merge yok.
+kaybolmaz hâle getirdim. Vaka dokümanındaki güvenlik senaryolarını 96 kontrollük bir betiğe dönüştürüp CI'a bağladım. Arayüzü bir vaka yönetim aracı
+gibi yeniden kurdum. Kural basitti: önce kırmızı test, yeşil CI olmadan merge yok.
 
-## Nasıl incelersin?
+## Nasıl incelenir?
 
 | Süre | Ne | Nereden |
 |---|---|---|
@@ -53,8 +52,8 @@ gibi yeniden kurdum. Kodun önemli bir kısmını yapay zekâyla (Claude Code), 
 | Temiz makinede açılış | Açılmıyordu | `make up` yeterli |
 | Veritabanı | Tek Postgres | Servis başına Postgres, özel ağ, JWKS |
 | Puan kuralı | Her blok +15 | +15 yalnızca müşteri "ben yapmadım" dediyse |
-| Güvenlik | Müşteri personel puanlarını okuyabiliyordu | 96 saldırı denemesi her PR'da |
-| Testler | 5 C# testi | 51 .NET, 49 Python, 11 birim, 2 tarayıcı testi |
+| Güvenlik | Müşteri personel puanlarını okuyabiliyordu | 96 güvenlik kontrolü her PR'da |
+| Testler | 5 C# testi | 51 .NET, 49 Python, 11 frontend birim, 2 Playwright testi |
 | CI | Kırmızı | 5 iş yeşil, temiz makinede uçtan uca demo dahil |
 
 Ayrıntısı: [01 Hikâye](docs/01-hikaye.md).
@@ -89,7 +88,7 @@ Ayrıntısı: [01 Hikâye](docs/01-hikaye.md).
 7. **Kalibre edilmiş iki model ve dürüst metrikler:** Recall 0,52; sınırı saklamıyorum. → [07](docs/07-yapay-zeka.md#metrikler-dürüst-hâli)
 8. **JWKS ve refresh token rotation:** Private key yalnızca Identity'de; çalınan token tekrar kullanılırsa bütün
    oturumlar kapanıyor. → [06](docs/06-guvenlik.md)
-9. **Jürinin listesi bir betik:** 96 güvenlik kontrolü (IDOR, rol matrisi, JWT oynama, SQLi, XSS, brute force) her
+9. **Güvenlik senaryoları bir betik:** 96 güvenlik kontrolü (IDOR, rol matrisi, JWT oynama, SQLi, XSS, brute force) her
    PR'da gerçek sisteme karşı. → [06](docs/06-guvenlik.md#jüri-listesi-bir-betik-oldu)
 10. **SSE için ayrı servis:** Canlı bildirimler gateway'den ayrıldı; tarayıcı kısa ömürlü bir biletle bağlanıyor. → [11](docs/11-cozdugum-problemler.md#7-gerçek-zamanlı-bildirim-gatewayin-içindeydi)
 11. **Aynı ekran kodu, iki taşıma katmanı:** Canlı demo tarayıcıda Service Worker ile çalışıyor; canlı derlemeye demo
@@ -154,7 +153,7 @@ BACKEND/
   contracts/openapi/       OpenAPI anlık görüntüleri
   docker-compose.yml       tek komutluk sistem
 FRONTEND/app/              React SPA, demo modu (src/demo), Playwright testleri
-scripts/                   demo.py (zorunlu akış), security.py (jüri saldırıları)
+scripts/                   demo.py (zorunlu akış), security.py (güvenlik senaryoları)
 docs/                      bu dokümanlar (Türkçe) ve docs/en (İngilizce)
 ```
 

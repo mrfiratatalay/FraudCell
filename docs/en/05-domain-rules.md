@@ -32,7 +32,7 @@ stateDiagram-v2
 
 Transitions happen only through the methods of
 [RiskCase.cs](../../BACKEND/src/Services/Transaction/FraudCell.Transaction.Service/Domain/RiskCase.cs). An invalid
-transition returns `409 INVALID_CASE_TRANSITION`. Every transition is written to `case_transitions` with who, when and
+transition returns `422 INVALID_CASE_TRANSITION`. Every transition is written to `case_transitions` with who, when and
 why; the "case history" on the analyst's screen is that table.
 
 ## Assignment

@@ -30,7 +30,7 @@ stateDiagram-v2
 ```
 
 Geçişler yalnızca [RiskCase.cs](../BACKEND/src/Services/Transaction/FraudCell.Transaction.Service/Domain/RiskCase.cs)
-içindeki metotlarla yapılır. Geçersiz bir geçiş `409 INVALID_CASE_TRANSITION` döner. Her geçiş `case_transitions`
+içindeki metotlarla yapılır. Geçersiz bir geçiş `422 INVALID_CASE_TRANSITION` döner. Her geçiş `case_transitions`
 tablosuna kim, ne zaman ve neden bilgisiyle yazılır; analist ekranındaki "Vaka geçmişi" bu tablodur.
 
 ## Atama

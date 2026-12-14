@@ -25,7 +25,7 @@
   <img alt="CI" src="https://github.com/mrfiratatalay/FraudCell/actions/workflows/ci.yml/badge.svg">
 </p>
 
-## In my words
+## About the project
 
 We built FraudCell overnight at the Turkcell CodeNight 2026 All-Star final, as a team of two that I captained (Ayşe
 Mandıralı and me). The case: score every payment with AI, turn risky ones into cases for an analyst with the right
@@ -33,9 +33,8 @@ specialty, track them against an SLA, ask the customer "was this you?" when need
 night ended the system worked, but it didn't start on a clean machine.
 
 After the event I finished it on my own. I gave every service its own database and made events impossible to lose with
-an outbox and an inbox. I wrote the 96 attacks the jury would try into a script that runs in CI, and rebuilt the UI as a
-case-management tool. I wrote a large part of the code with AI (Claude Code), under rules I set: a red test first, and no
-merge without green CI.
+an outbox and an inbox. I turned the security scenarios from the case document into a 96-check script that runs in CI, and
+rebuilt the UI as a case-management tool. The rule was simple: a red test first, and no merge without green CI.
 
 ## How to review it
 
@@ -54,7 +53,7 @@ merge without green CI.
 | Databases | One Postgres | A Postgres per service, private networks, JWKS |
 | Point rule | Every block earned +15 | +15 only when the customer said "it wasn't me" |
 | Security | Customers could read staff points | 96 attack checks on every PR |
-| Tests | 5 C# tests | 51 .NET, 49 Python, 11 unit, 2 browser tests |
+| Tests | 5 C# tests | 51 .NET, 49 Python, 11 frontend unit, 2 Playwright tests |
 | CI | Red | 5 green jobs, including an end-to-end demo on a clean machine |
 
 More in [01 Story](docs/en/01-story.md).
@@ -91,7 +90,7 @@ The interface is in Turkish.
 7. **Two calibrated models and honest metrics:** recall is 0.52, and I say so. → [07](docs/en/07-ai.md#metrics-honestly)
 8. **JWKS and refresh-token rotation:** the private key stays in Identity; reusing a stolen token ends every session.
    → [06](docs/en/06-security.md)
-9. **The jury's list as a script:** 96 security checks (IDOR, role matrix, JWT tampering, SQLi, XSS, brute force) run
+9. **Security scenarios as a script:** 96 security checks (IDOR, role matrix, JWT tampering, SQLi, XSS, brute force) run
    against the real system on every PR. → [06](docs/en/06-security.md#the-jurys-list-became-a-script)
 10. **A separate service for SSE:** live notifications moved out of the gateway; the browser connects with a short-lived
     ticket. → [11](docs/en/11-problems-i-solved.md#7-live-notifications-lived-inside-the-gateway)
@@ -157,7 +156,7 @@ BACKEND/
   contracts/openapi/       OpenAPI snapshots
   docker-compose.yml       the whole system, one command
 FRONTEND/app/              React SPA, demo mode (src/demo), Playwright tests
-scripts/                   demo.py (mandatory flow), security.py (the jury's attacks)
+scripts/                   demo.py (mandatory flow), security.py (security scenarios)
 docs/                      documentation (Turkish), docs/en (English)
 ```
 

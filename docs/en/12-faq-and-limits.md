@@ -40,13 +40,13 @@ real system on every PR.
 **What was your part?**
 We were two on the hackathon night, and I was the captain. That night Ayşe wrote the architecture documents, the first
 versions of the Identity and Transaction services and the frontend's foundation. I did the integration, the flow that
-works with the AI down, the demo flows and the UI. I did the post-event completion (Parts 0–6) on my own. I wrote a large
+works with the AI down, the demo flows and the UI. I did the post-event completion on my own. I wrote a large
 part of the code with AI (Claude Code), under rules I set myself. I read every change, verified it with tests and
 merged it in small PRs.
 
 **How do you own code written with AI?**
 I set the rules: one-command start, a red test first for every business rule, no merge without green CI. I wrote each
-PR description, and I checked every number in these documents against the code.
+PR description.
 
 ## Known limits
 
